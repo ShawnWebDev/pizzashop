@@ -5,7 +5,9 @@
 
 ### Description:
 
-Pizza Shop is a full-stack digital ordering system designed for real-world restaurant operations. It features a reactive customer flow for ordering, a live fulfillment dashboard for employees, and data-driven reporting tools for management.
+Pizza Shop is my first full-stack application written in Java Spring Boot. 
+
+It is full-stack digital ordering system designed for real-world restaurant operations. It features a reactive customer flow for ordering, a live fulfillment dashboard for employees, and data-driven reporting tools for management.
 
 
 ### Install Guide (Docker):
