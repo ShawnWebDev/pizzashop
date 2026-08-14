@@ -1,6 +1,6 @@
 
 # Pizza Shop 🍕
-## A High-Performance Menu Management, Inventory Tracking, and POS System
+## A Point of Sale with Menu & Inventory Management 
 
 [Video Demo](https://drive.google.com/file/d/13ki8c5M8HGZuZ-buJWf9Fa-VZgjx0Loq/view?usp=sharing)
 
